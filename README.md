@@ -20,43 +20,44 @@
 ###  ●	Geometry instruments.
 
 ## PROCEDURE:
-###   1. Draw a horizontal line AD of length 120 mm. 
-###   2. At A, Draw a line AB of length 30 mm at an angle of 600 
-###   3. With B as centre, BC = AD = 120mm draw an arc 
-###   4. With D as centre, CD = 60 mm draw another arc 
-###   5. Join BC and DC 
+. Open the virtual lab experiment titled “Acceleration Analysis of Grashof Four Bar Mechanism.”
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
+2. Click on the Variables option on the left side of the screen.
 
-###   This value of VBA is used to decide the scale for the velocity diagram 
-###   Let us construct the velocity diagram taking a scale: 
-###   0.3141 m/s = 60 mm (say) 
-###   1. The fixed link AD, appears as a point in the velocity diagram 
-###   2. From a, draw ab = 60mm, perpendicular to AB in configuration diagram and in the direction of velocity (downward direction) 
-###   3. From b, draw vector bc perpendicular to BC
-###   4. From (a,d), draw vector cd perpendicular to CD. This will intersect the previous vector at c.  
+3. Enter the given link dimensions:
+- \(r_1 = 80\) mm
+- \(r_2 = 40\) mm
+- \(r_3 = 80\) mm
+- \(r_4 = 80\) mm
+4. Set the angular velocity of the input link:
+- \(\omega_2 = 1.4\) rad/s.
+5. Click on the Simulation option to view the four-bar linkage mechanism.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/76094ae8-a8af-48f3-b2c4-472ab800cc8e)
+6. Observe the position diagram of the Grashof four-bar mechanism and identify the four links (AB, BC, CD and DA).
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/cb44fabe-6e16-4550-a2ec-4ee0f4cb6774)
+7. Observe the velocity diagram and note the velocity vectors of the links.
 
-###   1. First measure cd from velocity diagram  
-###   2. Now, Calculate VCd using the scale of the diagram 
-###   3. Finally, calculate ωcd from the relation v = rω 
-###   Thus, link CD revolves with ωcd = 4 rad/s (clockwise about D) 
+8. Observe the acceleration diagram and study the acceleration vectors of the different links.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/97627fa4-0d38-412c-8745-082bd7b85299)
+9. Allow the mechanism to rotate and observe the change in position, velocity and acceleration diagrams.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/15f7e50d-486d-46d0-bed0-8f51b36e7396)
+10. Use the Pause button to stop the simulation at the required position.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/b01469ff-cb80-4ca6-a6ef-ae521ee9b717)
+11. Record the velocity and acceleration values displayed in the data table.
 
+12. Repeat the observation for different positions of the input link, if required.
+
+13. Compare the obtained velocity and acceleration values and study the motion of the four-bar mechanism.
 
 ## Output:
+<img width="1160" height="797" alt="Screenshot 2026-12-01 134508" src="https://github.com/user-attachments/assets/35c6d811-03a9-4f17-b91f-317144667718" />
+<img width="980" height="423" alt="image" src="https://github.com/user-attachments/assets/8abebbd2-28a3-436b-a539-c45b10ef5758" />
+
+<img width="1172" height="811" alt="Screenshot 2026-12-01 134534" src="https://github.com/user-attachments/assets/260cd283-d6aa-412a-92ee-730aa7b06e31" />
 
 
-### Name:
-### Register Number: 
+### Name: NAVEENKUMAR M
+### Register Number: 26019228
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
